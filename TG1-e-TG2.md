@@ -1,8 +1,6 @@
 Trabalho de Desenvolvimento de Sistemas
 
 TG1
-![Captura de tela 2024-03-28 080657](https://github.com/Nobreguera/UML-/assets/147204704/b227fee9-1704-4db2-a27e-86ab366912f8)
-
 
 Caso de Uso: Fazer Pedidos Online
 
@@ -16,4 +14,8 @@ Caso de Uso: Fazer Pedidos Online
 
 -Fluxo Alternativo: No passo 7, se o cliente decidir cancelar o pedido, ele pode esvaziar o carrinho ou simplesmente sair sem finalizar o pedido. No passo 12, se ocorrer um erro no processamento do pagamento, o sistema notificará o cliente e permitirá que ele insira informações de pagamento corretas.
 
--Pós Condições: O pedido é registrado no sistema. O restaurante recebe o pedido e o prepara para entrega. O cliente recebe um resumo do pedi
+-Pós Condições: O pedido é registrado no sistema. O restaurante recebe o pedido e o prepara para entrega. O cliente recebe um resumo do pedido
+
+
+![Captura de tela 2024-03-28 080657](https://github.com/Nobreguera/UML-/assets/147204704/b424e674-1120-4c1d-923f-40bfdbae2a04)
+
